@@ -1,6 +1,4 @@
-/**
- * Funções puras de filtragem e ordenação (sem DOM) para facilitar os testes.
- */
+
 
 export function normalize(text) {
   return String(text ?? "")
@@ -23,7 +21,7 @@ export function filterRestaurants(list, { search = "", category = "", maxPrice =
 
 export function sortRestaurants(list, by = "rating") {
   const copy = [...list];
-  if (by === "name") return copy.sort((a, b) => a.name.localeCompare(b.name, "pt-BR"));
+  if (by == "name") return copy.sort((a, b) => a.name.localeCompare(b.name, "pt-BR"));
   if (by === "price") return copy.sort((a, b) => a.price - b.price || b.rating - a.rating);
   return copy.sort((a, b) => b.rating - a.rating || a.name.localeCompare(b.name, "pt-BR"));
 }
