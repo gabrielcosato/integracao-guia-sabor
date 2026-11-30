@@ -1,6 +1,4 @@
-/**
- * Funções puras de filtragem e ordenação (sem DOM) para facilitar os testes.
- */
+
 
 export function normalize(text) {
   return String(text ?? "")
