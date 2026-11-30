@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Cantina da Nonna", "category": "Italiana", "price": 2, "rating": 4.6, "neighborhood": "Centro", "description": "Massas artesanais e molho de longa cocção." },
+  { "id": 2, "name": "Sushi Sakura", "category": "Japonesa", "price": 3, "rating": 4.8, "neighborhood": "Jardins", "description": "Rodízio premium e peixes frescos diariamente." },
+  { "id": 3, "name": "Boteco do Zé", "category": "Bar", "price": 1, "rating": 4.2, "neighborhood": "Vila Nova", "description": "Petiscos, chope gelado e música ao vivo." },
+  { "id": 4, "name": "Churrascaria Gaúcha", "category": "Churrasco", "price": 3, "rating": 4.5, "neighborhood": "Centro", "description": "Cortes nobres servidos no espeto." },
+  { "id": 5, "name": "Verde Vida", "category": "Vegetariana", "price": 2, "rating": 4.4, "neighborhood": "Jardins", "description": "Pratos vegetarianos e veganos com ingredientes orgânicos." },
+  { "id": 6, "name": "Taco Loco", "category": "Mexicana", "price": 1, "rating": 4.0, "neighborhood": "Vila Nova", "description": "Tacos, nachos e margaritas em ambiente descontraído." },
+  { "id": 7, "name": "Pizzaria Napoli", "category": "Italiana", "price": 2, "rating": 4.7, "neighborhood": "Bela Vista", "description": "Pizza napolitana assada em forno a lenha." },
+  { "id": 8, "name": "Bar do Mirante", "category": "Bar", "price": 2, "rating": 4.3, "neighborhood": "Bela Vista", "description": "Drinks autorais com vista panorâmica da cidade." }
+]
