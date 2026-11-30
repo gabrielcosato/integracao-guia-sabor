@@ -1,0 +1,19 @@
+{
+  "name": "guia-restaurantes",
+  "version": "0.1.0",
+  "description": "SPA de guia de restaurantes e bares - trabalho final de Integração Contínua",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=\"src/js/lib/**/*.js\" --test-coverage-lines=80 --test-coverage-functions=80 --test-coverage-branches=70 \"tests/**/*.test.js\"",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^9.15.0",
+    "@eslint/js": "^9.15.0"
+  }
+}
