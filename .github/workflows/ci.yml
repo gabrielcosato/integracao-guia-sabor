@@ -24,7 +24,7 @@ jobs:
           node-version: 22
           cache: npm
       - name: Instalar dependências
-        run: npm ci
+        run: npm ci --ignore-scripts
       - name: Lint (ESLint)
         run: npm run lint
       - name: Testes + cobertura mínima (falha se < limites)
@@ -39,7 +39,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - name: npm audit (vulnerabilidades altas ou críticas falham o pipeline)
         run: npm audit --audit-level=high
 
@@ -53,7 +53,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - name: Gerar dist/
         run: npm run build
       - name: Publicar artefato (download na aba Actions)
