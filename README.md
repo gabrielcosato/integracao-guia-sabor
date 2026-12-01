@@ -2,7 +2,7 @@
 
 SPA de guia de restaurantes e bares (HTML, CSS e JavaScript puro), criada como trabalho final de **Integração Contínua**. O foco é o processo de CI/CD, não a complexidade da aplicação.
 
-- **Aplicação publicada:** https://gabrielcosato.github.io/integracao-guia-restaurantes/
+- **Aplicação publicada:** https://gabrielcosato.github.io/integracao-guia-sabor/
 - **Monitoramento:** aba *Actions* → workflow "Monitoramento"
 
 ## A aplicação
