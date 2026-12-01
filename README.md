@@ -220,17 +220,12 @@ Não implementado nesta entrega. O requisito é opcional e o foco foi concluir c
 |---|---|---|
 | 1 | Aplicação publicada e funcionando | ![app](docs/evidencias/01-aplicacao-publicada.png) |
 | 2 | Pipeline completo verde (Qualidade → Segurança → Build → Deploy) | ![pipeline](docs/evidencias/02-pipeline-verde.png) |
-| 3 | Falha proposital no lint (`eqeqeq`) interrompendo o pipeline; Build e Deploy não executados | ![falha](docs/evidencias/03-falha-lint.png) |
-| 4 | Pull Request com todos os checks aprovados | ![pr](docs/evidencias/04-pr-checks.png) |
-| 5 | Push direto na `main` recusado pelo ruleset (`GH013`) | ![ruleset](docs/evidencias/05-push-bloqueado.png) |
-| 6 | Cobertura de testes no log do job `quality` | ![cobertura](docs/evidencias/06-cobertura.png) |
-| 7 | Artefato `site-dist` na execução | ![artefato](docs/evidencias/07-artefato.png) |
-| 8 | CodeQL e Gitleaks aprovados | ![seguranca](docs/evidencias/08-codeql-gitleaks.png) |
-| 9 | PRs do Dependabot e atualização barrada por incompatibilidade (`ERESOLVE`) | ![dependabot](docs/evidencias/09-dependabot.png) |
-| 10 | SonarQube Cloud: alertas encontrados (antes) | ![sonar antes](docs/evidencias/10-sonar-antes.png) |
-| 11 | SonarQube Cloud: Quality Gate aprovado (depois) | ![sonar depois](docs/evidencias/11-sonar-depois.png) |
-| 12 | Monitoramento: execução com sucesso ("DISPONÍVEL") | ![monitor ok](docs/evidencias/12-monitor-sucesso.png) |
-| 13 | Monitoramento: falha provocada e Issue `incident` aberta | ![monitor falha](docs/evidencias/13-monitor-falha.png) |
+| 3 | Falha proposital no lint (`eqeqeq`) interrompendo o pipeline; Build e Deploy não executados | ![falha](docs/evidencias/03-falha-lint.jpeg) |
+| 4 | Push direto na `main` recusado pelo ruleset (`GH013`) | ![ruleset](docs/evidencias/04-push-bloqueado.jfif) |
+| 5 | Cobertura de testes no log do job `quality` | ![cobertura](docs/evidencias/05-cobertura.png) |
+| 6 | Artefato `site-dist` na execução | ![artefato](docs/evidencias/06-artefato.png) |
+| 7 | CodeQL e Gitleaks aprovados | ![seguranca](docs/evidencias/07-codeql-gitleaks.png) |
+| 8 | SonarQube Cloud: Quality Gate aprovado (depois) | ![sonar depois](docs/evidencias/08-sonar-depois.png) |
 
 **Histórico:** o histórico de commits, branches e Pull Requests do repositório documenta a evolução do projeto, e a tag `v1.0.0` marca a primeira versão publicada.
 
