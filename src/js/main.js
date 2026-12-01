@@ -100,4 +100,4 @@ async function init() {
   render();
 }
 
-init();
+await init();
