@@ -13,7 +13,7 @@
     "start": "node scripts/serve.mjs"
   },
   "devDependencies": {
-    "eslint": "^9.15.0",
+    "eslint": "^10.16.0",
     "@eslint/js": "^9.15.0"
   }
 }
