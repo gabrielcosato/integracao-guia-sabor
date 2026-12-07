@@ -40,7 +40,7 @@ jobs:
 
       - name: Abrir issue em caso de falha
         if: failure()
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const title = "🚨 Aplicação indisponível";
